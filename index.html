@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tablica JS</title>
+</head>
+<body>
+
+<h2>Wyniki</h2>
+
+<p>Pierwszy element: </p>
+<p id="pierwszy"></p><br>
+<p>Liczba elementów tablicy:</p>
+<p id="liczba"></p><br>
+<p>Pierwszy i drugi element:</p>
+<p id="pierwszy_drugi"></p>
+
+
+<script>
+
+const auta = ["BMW", "Audi", "Opel", "Mercedes", "Toyota"];
+document.getElementById("pierwszy").innerHTML = auta[0];
+document.getElementById("liczba").innerHTML = auta.length;
+document.getElementById("pierwszy_drugi").innerHTML = auta[0] + ", " + auta[1];
+
+
+</script>
+
+</body>
+</html>
